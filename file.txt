@@ -5,3 +5,7 @@ SPAM ENTER
 cat ~/.ssh/id_ed25519.pub
 COPY THE KEY
 ssh -T git@github.com
+
+FOR PUSHING
+git remote set-url origin git@github.com:rachnf99/git-authentication.git (git-authentication is name of your repo)
+git push origin main
