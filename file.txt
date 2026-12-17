@@ -1,0 +1,7 @@
+git config --global user.email "rachnf99@gmail.com"
+git config --global user.name "rachnf99"
+ssh-keygen -t ed25519 -C "rachnf99@gmail.com"
+SPAM ENTER
+cat ~/.ssh/id_ed25519.pub
+COPY THE KEY
+ssh -T git@github.com
